@@ -1,1 +1,42 @@
 /* Your CSS here. */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+} 
+
+.personal-info {
+    background-color: gray;
+    color: white;
+    max-width: 500px; 
+    text-align: center;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 5px;
+} 
+
+.my-image {
+    width: 150px;
+    height: 150px; 
+    border-radius: 5px;
+    display: block; 
+    margin: 20px auto 20px auto;  
+}
+
+a {
+  color: #e5a3ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline; 
+} 
+
+p {
+  text-align: left;
+  line-height: 1.5;
+}
+
+.buttons button:hover {
+  opacity: 0.9;
+}
